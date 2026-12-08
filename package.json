@@ -1,0 +1,15 @@
+{
+  "name": "education",
+  "version": "1.0.0",
+  "description": "An education platform to help Teachers and Students to learn how to use technology",
+  "license": "ISC",
+  "author": "Asaph Mwangi",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "test": "dev"
+  },
+  "devDependencies": {
+    "electron": "^45.6.1"
+  }
+}
